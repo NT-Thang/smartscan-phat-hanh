@@ -2,12 +2,42 @@
  "goi": [
   {
    "pkg": "org.smartscan.offline",
-   "version": "0.9.14",
-   "code": 15,
+   "version": "0.9.16",
+   "code": 17,
    "file": "SmartScan-Offline.apk",
-   "size": 58110735,
-   "sha256": "211685b6db60e1b33fe1eb011c709ac0994e7b78e38487e95c5c3cef0f390541",
-   "notes": "- Chọn tài liệu, trang, mục trong thùng rác đều có ô tích, viền đậm và dòng đếm \"Đã chọn 3/20\".\n- Nút Chọn ở đầu màn hình; vẫn giữ tay để chọn nhanh. Tất cả để chọn hết hoặc bỏ chọn hết.\n- Thanh lệnh phía dưới có chữ: Xóa, Chuyển, Gộp, Ghép trang, Đổi tên. Lệnh chưa dùng được thì mờ đi.\n- Trước khi xóa, hộp hỏi nêu số lượng và tên tài liệu.\n- Nút Quét không còn bị danh sách che một phần."
+   "size": 15124155,
+   "sha256": "ddb830dc874dc5dc1cd26a299f03cc6dc5ef473a38cbad00c3b30a81eb53091e",
+   "notes": "- Sổ văn bản: tự đọc số, ngày, cơ quan, trích yếu, hạn xử lý; tách tập quét thành từng văn bản; nhắc hạn; xuất Excel.\n- Xuất PDF/A lưu trữ hai lớp. So hai bản văn bản. Ghép ảnh bản vẽ khổ lớn. Mẫu quét lưu sẵn.\n- Word kiểu Giữ vị trí: trình bày như bản giấy, chữ vẫn sửa được. Xem Word, Excel đúng trình bày ngay trong ứng dụng.\n- Chụp trang bị lóa hai lần rồi ghép bỏ vệt lóa. Giấy chồng nhau: chạm vào tờ cần lấy.\n- Tìm và xóa nét bút đen, bút chì ngoài chữ in, có xem trước.\n- Đồng bộ hai máy trong cùng Wi-Fi. Gửi tệp có mã cho người ở xa, mở bằng trình duyệt.\n- Kiểm tra chữ ký số trong PDF. Chia mã khôi phục thành 3 phần, giữ 2 phần là mở được kho.\n- Thêm nhận dạng tiếng Hy Lạp, Miến Điện.\n- Bản cài nhẹ còn 15 MB, lần cập nhật sau chỉ tải phần thay đổi. Phần đọc công thức toán (khoảng 41 MB) tải một lần khi dùng tới.",
+   "va": [
+    {
+     "tu": "d945a2c214523a56402a20f209bfaa1c3ed75d745c074c162bf6842402287f83",
+     "code": 16,
+     "file": "tu-16-den-17.va",
+     "size": 1700064,
+     "sha256": "84995bb42a7fd1119bfd0924e4c970d650e9e249e460a99f5eb175c48864a8f6"
+    },
+    {
+     "tu": "7fca30aadc27beab1aa6f6c28b707c6ddf8bea44a52ff1e0a04e9b1026de1c64",
+     "code": 13,
+     "file": "tu-13-den-17.va",
+     "size": 1702465,
+     "sha256": "6158b1e6023a62ff1a7ab9c86758f045aad7e0b6e21c4a65ebc051906cf0d000"
+    },
+    {
+     "tu": "a4f3865479dde09f2ddd9e608334b8c07e52cd9817a54dde21c0f00cc2b8d7a0",
+     "code": 14,
+     "file": "tu-14-den-17.va",
+     "size": 1702468,
+     "sha256": "3e3961c6ffc5c8c5bcf8ed706dc7715758d63ad5e52c370a4074d7e3b1b5a816"
+    },
+    {
+     "tu": "211685b6db60e1b33fe1eb011c709ac0994e7b78e38487e95c5c3cef0f390541",
+     "code": 15,
+     "file": "tu-15-den-17.va",
+     "size": 1702466,
+     "sha256": "147a0cd228cd974a611e5ebcb75381058ba3fc3e6eb7a5a033b572c14a3bb05a"
+    }
+   ]
   }
  ]
 }
