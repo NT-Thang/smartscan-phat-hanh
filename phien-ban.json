@@ -2,12 +2,12 @@
  "goi": [
   {
    "pkg": "org.smartscan.offline",
-   "version": "0.9.12",
-   "code": 13,
+   "version": "0.9.13",
+   "code": 14,
    "file": "SmartScan-Offline.apk",
-   "size": 58094351,
-   "sha256": "7fca30aadc27beab1aa6f6c28b707c6ddf8bea44a52ff1e0a04e9b1026de1c64",
-   "notes": "- Chụp liên tiếp không còn chụp thừa: mỗi trang một ảnh.\n- Chụp xong xem lại ngay, phóng to được, chưa ưng thì chụp lại đúng trang đó.\n- Tắt tiếng chụp; muốn có tiếng thì chọn trong Cài đặt.\n- Làm sạch tốt hơn: sợi tóc, chân ghim, vết ố vàng, chữ của tờ nằm dưới.\n- Giấy gập đôi không còn bị cắt mất nửa trang.\n- Báo đúng khi ảnh bị nhòe; ảnh quá nhòe không bị tẩy nhầm chữ."
+   "size": 58106639,
+   "sha256": "a4f3865479dde09f2ddd9e608334b8c07e52cd9817a54dde21c0f00cc2b8d7a0",
+   "notes": "- An toàn dữ liệu: đổi khóa mã hóa bị gián đoạn vẫn không mất tài liệu; tệp giữ khóa có bản dự phòng.\n- Tự sao lưu đọc lại kiểm rồi mới thay bản cũ. Lưu vào thư mục thì giữ 3 bản gần nhất.\n- Thùng rác: tài liệu, trang đã xóa lấy lại được trong 30 ngày.\n- Đổi bộ lọc, cắt lại, xoay trang không làm mất phần văn bản, bảng đã sửa tay.\n- Tự chép ra thư mục: một tài liệu lỗi không chặn các tài liệu khác.\n- Thời gian chờ khi nhập sai PIN không còn bị vượt qua bằng cách đổi giờ."
   }
  ]
 }
