@@ -2,12 +2,12 @@
  "goi": [
   {
    "pkg": "org.smartscan.offline",
-   "version": "0.9.13",
-   "code": 14,
+   "version": "0.9.14",
+   "code": 15,
    "file": "SmartScan-Offline.apk",
-   "size": 58106639,
-   "sha256": "a4f3865479dde09f2ddd9e608334b8c07e52cd9817a54dde21c0f00cc2b8d7a0",
-   "notes": "- An toàn dữ liệu: đổi khóa mã hóa bị gián đoạn vẫn không mất tài liệu; tệp giữ khóa có bản dự phòng.\n- Tự sao lưu đọc lại kiểm rồi mới thay bản cũ. Lưu vào thư mục thì giữ 3 bản gần nhất.\n- Thùng rác: tài liệu, trang đã xóa lấy lại được trong 30 ngày.\n- Đổi bộ lọc, cắt lại, xoay trang không làm mất phần văn bản, bảng đã sửa tay.\n- Tự chép ra thư mục: một tài liệu lỗi không chặn các tài liệu khác.\n- Thời gian chờ khi nhập sai PIN không còn bị vượt qua bằng cách đổi giờ."
+   "size": 58110735,
+   "sha256": "211685b6db60e1b33fe1eb011c709ac0994e7b78e38487e95c5c3cef0f390541",
+   "notes": "- Chọn tài liệu, trang, mục trong thùng rác đều có ô tích, viền đậm và dòng đếm \"Đã chọn 3/20\".\n- Nút Chọn ở đầu màn hình; vẫn giữ tay để chọn nhanh. Tất cả để chọn hết hoặc bỏ chọn hết.\n- Thanh lệnh phía dưới có chữ: Xóa, Chuyển, Gộp, Ghép trang, Đổi tên. Lệnh chưa dùng được thì mờ đi.\n- Trước khi xóa, hộp hỏi nêu số lượng và tên tài liệu.\n- Nút Quét không còn bị danh sách che một phần."
   }
  ]
 }
