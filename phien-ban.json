@@ -2,12 +2,12 @@
  "goi": [
   {
    "pkg": "org.smartscan.offline",
-   "version": "0.9.11",
-   "code": 12,
+   "version": "0.9.12",
+   "code": 13,
    "file": "SmartScan-Offline.apk",
-   "size": 57619136,
-   "sha256": "5eea7b529f6c2091b878f2bf3035e68d66fb7d03ccb388eb55bc7450ddefe9d5",
-   "notes": "- Tự xóa nếp gấp, vết rách, viền xám, góc bàn; trang ra trắng và vuông.\n- Đoán lại chữ đọc sai tốt hơn, cả văn bản thông thường.\n- Ghép tới 100 trang vào một ảnh, tới 30 trang lên một tờ A4 hoặc A3.\n- Ghép bao nhiêu tệp PDF cũng được; xuất tài liệu dài không còn hết bộ nhớ.\n- Nhắc trang chụp trùng, trang thiếu mép giấy.\n- Sửa lỗi sập khi bật liên kết Wi-Fi rồi tắt ngay; lỗi hỏi lại mật khẩu của tài liệu có khóa riêng."
+   "size": 58094351,
+   "sha256": "7fca30aadc27beab1aa6f6c28b707c6ddf8bea44a52ff1e0a04e9b1026de1c64",
+   "notes": "- Chụp liên tiếp không còn chụp thừa: mỗi trang một ảnh.\n- Chụp xong xem lại ngay, phóng to được, chưa ưng thì chụp lại đúng trang đó.\n- Tắt tiếng chụp; muốn có tiếng thì chọn trong Cài đặt.\n- Làm sạch tốt hơn: sợi tóc, chân ghim, vết ố vàng, chữ của tờ nằm dưới.\n- Giấy gập đôi không còn bị cắt mất nửa trang.\n- Báo đúng khi ảnh bị nhòe; ảnh quá nhòe không bị tẩy nhầm chữ."
   }
  ]
 }
