@@ -2,68 +2,82 @@
  "goi": [
   {
    "pkg": "org.smartscan.offline",
-   "version": "0.9.20",
-   "code": 21,
+   "version": "0.9.21",
+   "code": 22,
    "file": "SmartScan-Offline.apk",
-   "size": 15607925,
-   "sha256": "82683a70275501868198532b8935f232b1062551cbec51d4a462421b31bb808f",
-   "notes": "- Viết, vẽ tay lên trang quét và tệp PDF: bút mực, bút dạ quang, tẩy, hoàn tác. Nét được lưu riêng, mở lại vẫn sửa được.\n- In thẳng ra máy in từ bảng Gửi, xuất và từ trình xem PDF.\n- Làm nét, làm sạch trang nhanh hơn, chất lượng giữ nguyên.\n- Sửa lỗi thỉnh thoảng bấm chụp mà không ra ảnh khi chụp liên tiếp nhiều trang. Máy ảnh bị treo thì tự mở lại.\n- Gồm bản sửa 0.9.19: ứng dụng mở được bình thường khi trong máy còn trang chưa xử lý xong.",
+   "size": 15747189,
+   "sha256": "4dca76eb5f18e112a8724a443015c66ac85059b2906793bf0c596f128ff5c466",
+   "notes": "- Xử lý trang nhanh hơn nhiều: các bước nặng (cắt trang, san sáng, tô màu, dọn vết) chuyển sang mã máy, đo trên máy ảo Android nhanh gấp 3 đến 20 lần tùy bước; mạng làm nét nhanh hơn khoảng 1,5 lần. Ảnh ra giữ nguyên chất lượng.\n- Chữ chìm in chéo trên trang (tên tài khoản, ngày giờ tải, BẢN SAO) không còn bị làm đậm hơn chữ văn bản. Chế độ Thần kỳ bỏ hẳn, các chế độ khác giữ đúng độ nhạt như bản giấy.\n- Cọ xóa trắng 4 cỡ và khoanh tự do để xóa: bỏ chữ viết thêm, vết bẩn, vùng thừa sát nét, lấp bằng đúng màu giấy tại chỗ. Hoàn tác được, mở lại vẫn lấy lại được.\n- Dùng được cho cả trang quét và tệp PDF. Trang quét thì phần văn bản nhận dạng cũng bỏ phần chữ đã xóa.\n- Nhật ký (Cài đặt) ghi thời gian từng bước, đo riêng cho mỗi bản.",
    "va": [
     {
-     "tu": "d00b2d64f62126d8365c69da4b18e886abeee23432753a6daa04e2c712da2fb4",
-     "code": 18,
-     "file": "tu-18-den-21.va",
-     "size": 4005824,
-     "sha256": "e42105534eebc1068220461bf198306ed729b5ff64de6e38277d0cfb96c265a0"
-    },
-    {
-     "tu": "7c2d6bbc284a50a13f7a256597abaa0f63a46a4cb496abfc822aa7c438788a5d",
-     "code": 20,
-     "file": "tu-20-den-21.va",
-     "size": 3896184,
-     "sha256": "03c07cece124904fc71199eec3b8d88c2d5254d9a5a36f791a54d0a91cd9d5d3"
+     "tu": "ca3eb5a0f350f45a1dc974517d2d0617329085ea9cee752496f89c085df61298",
+     "code": 19,
+     "file": "tu-19-den-22.va",
+     "size": 4052644,
+     "sha256": "a97e2021afad13bf84ae863a6e359566d782784b8a0136489667551c72421b0c"
     },
     {
      "tu": "ddb830dc874dc5dc1cd26a299f03cc6dc5ef473a38cbad00c3b30a81eb53091e",
      "code": 17,
-     "file": "tu-17-den-21.va",
-     "size": 4328899,
-     "sha256": "b7e25278c539e0285cef7edcd05b58ba39a368c1b4bbc3d965e6240a4bc85633"
-    },
-    {
-     "tu": "af8317f37bc870da5d89d626c1ccce2986c4ecec6a4b50c29bd564723c46eb17",
-     "code": 17,
-     "file": "tu-17-den-21-2.va",
-     "size": 4328899,
-     "sha256": "86cb7072d09d71784ff33589fe2655d804aa3c5a69f61fe458d9cf686e92beae"
-    },
-    {
-     "tu": "dfd97c580f7218779acb7a2b5e3402ee9058cb30aab52482c2dfb028a8307788",
-     "code": 18,
-     "file": "tu-18-den-21-2.va",
-     "size": 4005820,
-     "sha256": "b60f4b8a02dc7608f6afa5c1a93f3be054c82b760a98cd93201df68758a3b6d4"
+     "file": "tu-17-den-22.va",
+     "size": 4471413,
+     "sha256": "9b3268d3052be7b53899a37d330e22b75501ff468727e9fa167d8cf5cd6c2422"
     },
     {
      "tu": "793f4554c312b11ba4bc591bfd0ee9e6fe41623caeb5399d9ccf128a671ca078",
      "code": 20,
-     "file": "tu-20-den-21-2.va",
-     "size": 3896176,
-     "sha256": "4262659394760033494ddabdac555fbf56ee138c172122d400e4fbba94c55d8e"
+     "file": "tu-20-den-22.va",
+     "size": 4038799,
+     "sha256": "b3a541cad6fb01100e5321e3007d659f2cf4eaedbc0bd3777cd1a7aa0189d65c"
     },
     {
      "tu": "d8d162c861976e84fed1f511c8b9e316d1e4339e79141a866693315f4befc8a9",
      "code": 19,
-     "file": "tu-19-den-21.va",
-     "size": 3909913,
-     "sha256": "c62491766393f922482e877d0712f0a8ad501fb73ba3a07c39e743b08880a7b3"
+     "file": "tu-19-den-22-2.va",
+     "size": 4052650,
+     "sha256": "e4490a25d16443b2545c14153da73f1bf9077370cf8915307984aeb74f681d7d"
     },
     {
-     "tu": "ca3eb5a0f350f45a1dc974517d2d0617329085ea9cee752496f89c085df61298",
-     "code": 19,
-     "file": "tu-19-den-21-2.va",
-     "size": 3909900,
-     "sha256": "5de444cc9ecb949df302e988a07b86c32b17a8702a6c459ebceeecdbb7635e16"
+     "tu": "af8317f37bc870da5d89d626c1ccce2986c4ecec6a4b50c29bd564723c46eb17",
+     "code": 17,
+     "file": "tu-17-den-22-2.va",
+     "size": 4471418,
+     "sha256": "b2ffe9f57aa3a26f4a2115cc0c914a9dee56bc27cf694e5ed7b57e189763cbd4"
+    },
+    {
+     "tu": "dfd97c580f7218779acb7a2b5e3402ee9058cb30aab52482c2dfb028a8307788",
+     "code": 18,
+     "file": "tu-18-den-22.va",
+     "size": 4148490,
+     "sha256": "72c489f0bc6eeb47354da18bea40c145c9df54930936f7c1b1f7236e6c44c45e"
+    },
+    {
+     "tu": "82683a70275501868198532b8935f232b1062551cbec51d4a462421b31bb808f",
+     "code": 21,
+     "file": "tu-21-den-22.va",
+     "size": 4029775,
+     "sha256": "9c40164b133d8440fd04532e8a3eba65a5d0c6d928c3f6c747e52c8b3abafd76"
+    },
+    {
+     "tu": "7c2d6bbc284a50a13f7a256597abaa0f63a46a4cb496abfc822aa7c438788a5d",
+     "code": 20,
+     "file": "tu-20-den-22-2.va",
+     "size": 4038803,
+     "sha256": "f20069d2bd0a94467130d4b6058c6a4c686eefcb4f70390f74a5ae73d20c723e"
+    },
+    {
+     "tu": "d00b2d64f62126d8365c69da4b18e886abeee23432753a6daa04e2c712da2fb4",
+     "code": 18,
+     "file": "tu-18-den-22-2.va",
+     "size": 4148502,
+     "sha256": "6219a1ec9e3be8a064b51b8efbba4b8afab001c5056634b7a98e70960a521108"
+    },
+    {
+     "tu": "e566ecb561ad032a44e11b7dae901b0f2a962614ad7e3eeb078d328cc5034add",
+     "code": 21,
+     "file": "tu-21-den-22-2.va",
+     "size": 4029785,
+     "sha256": "c6416ab650535f33a46f27508b71734110b146f3cd49905dfbf5c8da829cb785"
     }
    ]
   }
