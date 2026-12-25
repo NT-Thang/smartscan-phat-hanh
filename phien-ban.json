@@ -2,82 +2,82 @@
  "goi": [
   {
    "pkg": "org.smartscan.offline",
-   "version": "0.9.23",
-   "code": 24,
+   "version": "0.9.24",
+   "code": 25,
    "file": "SmartScan-Offline.apk",
-   "size": 15870136,
-   "sha256": "6a69137d576f5225024c31f0653e22665a67ef1ca3e0d0359ba40d3d5307a7e4",
-   "notes": "- Nhanh hơn: ngay sau khi cập nhật máy không còn xử lý chậm như trước; trang tối hoặc nhiều chấm không còn bị kẹt lâu; ảnh nhỏ của các chế độ và thanh tinh chỉnh phản hồi nhanh.\n- Chèn chữ gõ, mũi tên, khung, vòng tròn, dấu đúng vào trang quét và PDF; dời, đổi cỡ, sửa lại được.\n- Chế độ Màn hình: khử vân sọc khi chụp màn hình máy tính, máy tự nhận ra và gợi ý.\n- PDF: thêm hình mờ, xóa hẳn phần đã che khỏi tệp.\n- Dùng được khi xoay ngang và trên máy tính bảng.\n- Chữ chìm in hạt thưa được bỏ sạch hơn.",
+   "size": 15976632,
+   "sha256": "bdc1530571ad0bc650cb0f5cc25ad2d011bea91a942b80730000ab0301ac1fc2",
+   "notes": "- Chụp màn hình máy tính, ti vi: chế độ Thần kỳ tự nhận ra, bỏ vân sọc, giữ nguyên ảnh, màu ô bảng và đường kẻ, chữ nhỏ không mất dấu. Bản trước làm trang bị loang trắng.\n- Trang giấy có ảnh, ô tô màu, tờ rơi, bút dạ quang: giữ đúng hình và màu, chỉ làm trắng phần giấy.\n- Dọn trang và mở ảnh chụp dọc nhanh hơn.\n- Đọc chữ trên màn hình nền tối đúng hơn.",
    "va": [
-    {
-     "tu": "e566ecb561ad032a44e11b7dae901b0f2a962614ad7e3eeb078d328cc5034add",
-     "code": 21,
-     "file": "tu-21-den-24.va",
-     "size": 4185050,
-     "sha256": "1b4fb30e111ffedf94d51ac2f7a5852cc05d29a73ec3ae9bdff7d531411f2b6f"
-    },
-    {
-     "tu": "d8d162c861976e84fed1f511c8b9e316d1e4339e79141a866693315f4befc8a9",
-     "code": 19,
-     "file": "tu-19-den-24.va",
-     "size": 4193401,
-     "sha256": "7a110cc0e341b81e15e1a48747a7d8a0241114180f7ffdf9566db7d57b50b120"
-    },
-    {
-     "tu": "a7c15a68234b73060424e9efc344ea178244d8cd6bca3ff25480df568b447d0f",
-     "code": 22,
-     "file": "tu-22-den-24.va",
-     "size": 4185055,
-     "sha256": "11f8e937e07605c10ebfdad3e7d262123a44235ebbd1a4c583ca4e0ce7e24988"
-    },
     {
      "tu": "4dca76eb5f18e112a8724a443015c66ac85059b2906793bf0c596f128ff5c466",
      "code": 22,
-     "file": "tu-22-den-24-2.va",
-     "size": 4185043,
-     "sha256": "ca000412f7ccff10fc7ccec7139bb65bf33e60de3d6a23c549a7198cc4d06699"
-    },
-    {
-     "tu": "82683a70275501868198532b8935f232b1062551cbec51d4a462421b31bb808f",
-     "code": 21,
-     "file": "tu-21-den-24-2.va",
-     "size": 4185044,
-     "sha256": "b0e6c681af78c76a29d27dac8173a5efc22fd00b08949362b632afb432d89d24"
-    },
-    {
-     "tu": "ca3eb5a0f350f45a1dc974517d2d0617329085ea9cee752496f89c085df61298",
-     "code": 19,
-     "file": "tu-19-den-24-2.va",
-     "size": 4193395,
-     "sha256": "31d93b2432806f7d7dee65aeb6d9a907a948a5f51cb0bbe3aef00eac37c7ef0a"
-    },
-    {
-     "tu": "7c2d6bbc284a50a13f7a256597abaa0f63a46a4cb496abfc822aa7c438788a5d",
-     "code": 20,
-     "file": "tu-20-den-24.va",
-     "size": 4193401,
-     "sha256": "2d27dc57002331235a57bad1bc3ab636f10c0254e5cf1402e1a96b571e93dadb"
-    },
-    {
-     "tu": "60cbaa916deb71a6eee64fb5ff14512c4bcce19e64f488faa6a0cba4515a22fd",
-     "code": 23,
-     "file": "tu-23-den-24.va",
-     "size": 4185049,
-     "sha256": "582592a6232279f387afad861d69ce8201df0689e95ed4eb4d1bcef7b16e2235"
-    },
-    {
-     "tu": "8c4986594c85492772f2dce201f41cef8bb48e5792a60c77aec4437a8bfa6177",
-     "code": 23,
-     "file": "tu-23-den-24-2.va",
-     "size": 4185038,
-     "sha256": "7a62c6846709cb9c951e9478bbc759f63f3100a9b4d72190c5cd7b81a7ec7814"
+     "file": "tu-22-den-25.va",
+     "size": 4294369,
+     "sha256": "660250886e472c86fc4ec7feb0dad2045bb5ab8acaaf19a2201ee9e6140c1654"
     },
     {
      "tu": "793f4554c312b11ba4bc591bfd0ee9e6fe41623caeb5399d9ccf128a671ca078",
      "code": 20,
-     "file": "tu-20-den-24-2.va",
-     "size": 4193397,
-     "sha256": "e859da857c4b110941300eda13472634844140a707d0ffa56102dfd998bb682b"
+     "file": "tu-20-den-25.va",
+     "size": 4302895,
+     "sha256": "c82fea605b18285a56b4a7e0d1f6e18357c71bebfb4f3e75d0eb86ccd11441fb"
+    },
+    {
+     "tu": "6a69137d576f5225024c31f0653e22665a67ef1ca3e0d0359ba40d3d5307a7e4",
+     "code": 24,
+     "file": "tu-24-den-25.va",
+     "size": 4237947,
+     "sha256": "4d5b59f5983eb037b761d22c2b971f28047c538b61770b6ac14fc60fd930b4c9"
+    },
+    {
+     "tu": "8c4986594c85492772f2dce201f41cef8bb48e5792a60c77aec4437a8bfa6177",
+     "code": 23,
+     "file": "tu-23-den-25.va",
+     "size": 4294367,
+     "sha256": "4a7b9fae978fc30b18afa302192e0220f15ea8dba7112317dc4d02a7c91e8557"
+    },
+    {
+     "tu": "a7c15a68234b73060424e9efc344ea178244d8cd6bca3ff25480df568b447d0f",
+     "code": 22,
+     "file": "tu-22-den-25-2.va",
+     "size": 4294383,
+     "sha256": "02213418b7e9d89b7bc3d2c64a4dded28ace54b964806d6bac17efc87fc7bd59"
+    },
+    {
+     "tu": "7c2d6bbc284a50a13f7a256597abaa0f63a46a4cb496abfc822aa7c438788a5d",
+     "code": 20,
+     "file": "tu-20-den-25-2.va",
+     "size": 4302901,
+     "sha256": "a4e2adb66630dec8bf1ec27fffc537bed14dc0599895416a9e65ab32d80a9227"
+    },
+    {
+     "tu": "82683a70275501868198532b8935f232b1062551cbec51d4a462421b31bb808f",
+     "code": 21,
+     "file": "tu-21-den-25.va",
+     "size": 4294365,
+     "sha256": "50c711de27869acc14b42fd71cb0beb98abd2c7897967e825dc53b22e846d514"
+    },
+    {
+     "tu": "60cbaa916deb71a6eee64fb5ff14512c4bcce19e64f488faa6a0cba4515a22fd",
+     "code": 23,
+     "file": "tu-23-den-25-2.va",
+     "size": 4294377,
+     "sha256": "4d7b65c3751bf02d38f10612ae91e84718e34b05e49e5fab89710dc6ac8b1813"
+    },
+    {
+     "tu": "e566ecb561ad032a44e11b7dae901b0f2a962614ad7e3eeb078d328cc5034add",
+     "code": 21,
+     "file": "tu-21-den-25-2.va",
+     "size": 4294377,
+     "sha256": "43bdb107197f0c22ce59941819dd8378ef751dd17f7337ba9f83787fb80f4d8c"
+    },
+    {
+     "tu": "7b5da664e1f8c08d54ca33a5559525bca8e0b40cbc9c8d258f8f1cb07b389a5b",
+     "code": 24,
+     "file": "tu-24-den-25-2.va",
+     "size": 4237965,
+     "sha256": "0fc619ceeb012916093809034a4708b79a8c01b6b135cd36a8109ace39a140cb"
     }
    ]
   }
