@@ -2,82 +2,82 @@
  "goi": [
   {
    "pkg": "org.smartscan.offline",
-   "version": "0.9.25",
-   "code": 26,
+   "version": "0.9.26",
+   "code": 27,
    "file": "SmartScan-Offline.apk",
-   "size": 16022006,
-   "sha256": "bc88bf94f08d994e56bb7f673538bdb1189f8ac3c27c26b0557aee9bb4e1b246",
-   "notes": "- Biểu tượng mới: máy quét xanh, vàng có chữ NTT.\n- Tên chức năng mới: Tuyệt đỉnh (nên dùng), Siêu nét, Tăng sáng, Ảnh gốc, Quét thẻ CCCD, Khung bảng, Tạo sách. Cách xử lý không đổi, tài liệu cũ giữ nguyên.\n- Xếp lại thứ tự chế độ: chế độ nên dùng đứng đầu.\n- Nhật ký ghi rõ khi Android đòi xác nhận lúc cập nhật, để tìm cách bỏ bước đó.",
+   "size": 16116361,
+   "sha256": "ae7511b5b09bedda80174c9cd9a6e9a2e0db41506c433cf9019e5762a224a9d6",
+   "notes": "- Tên mới: ScaNTT Image (trước đây là SmartScan Offline). Tài liệu, mã PIN, bản sao lưu cũ giữ nguyên.\n- Biểu tượng mới: sói trắng ngậm trang giấy có chữ NTT.\n- Tên chức năng mới: Tuyệt đỉnh (nên dùng), Siêu nét, Tăng sáng, Ảnh gốc, Quét thẻ CCCD, Khung bảng, Tạo sách.",
    "va": [
-    {
-     "tu": "8c4986594c85492772f2dce201f41cef8bb48e5792a60c77aec4437a8bfa6177",
-     "code": 23,
-     "file": "tu-23-den-26.va",
-     "size": 4339657,
-     "sha256": "8f138fb4afb0ffbe9af888ef735d7a270e3b951764a1d1eb090411087ecd5ced"
-    },
-    {
-     "tu": "82683a70275501868198532b8935f232b1062551cbec51d4a462421b31bb808f",
-     "code": 21,
-     "file": "tu-21-den-26.va",
-     "size": 4339653,
-     "sha256": "6e515146b8cc5a9782ef9313e2142396dee60eee794a684d76ef1e64dac632d5"
-    },
-    {
-     "tu": "bdc1530571ad0bc650cb0f5cc25ad2d011bea91a942b80730000ab0301ac1fc2",
-     "code": 25,
-     "file": "tu-25-den-26.va",
-     "size": 1333600,
-     "sha256": "02db48639d3daff9a9f606ca2965fed1dd9aed1751bbbc5d1561097c1a5871b3"
-    },
     {
      "tu": "6a69137d576f5225024c31f0653e22665a67ef1ca3e0d0359ba40d3d5307a7e4",
      "code": 24,
-     "file": "tu-24-den-26.va",
-     "size": 4305888,
-     "sha256": "68bf812cf8d6a576031973103c4a6cb8bcddfb85f34e11f860f26b49e7a83bff"
-    },
-    {
-     "tu": "60cbaa916deb71a6eee64fb5ff14512c4bcce19e64f488faa6a0cba4515a22fd",
-     "code": 23,
-     "file": "tu-23-den-26-2.va",
-     "size": 4339655,
-     "sha256": "1ae279c03fb4ebabffafa55e80f471b8c75503de6f6ece76aa92dfabbcf37751"
-    },
-    {
-     "tu": "e566ecb561ad032a44e11b7dae901b0f2a962614ad7e3eeb078d328cc5034add",
-     "code": 21,
-     "file": "tu-21-den-26-2.va",
-     "size": 4339658,
-     "sha256": "da0335684f2ce7f2a6c2b34162d4a67b91583c3103b8223c1131dab7b2f12bc1"
+     "file": "tu-24-den-27.va",
+     "size": 4430412,
+     "sha256": "b7e23519aebdcda9c451e6b344a5f3511f58af03f745f8c91242a130978b784a"
     },
     {
      "tu": "4dca76eb5f18e112a8724a443015c66ac85059b2906793bf0c596f128ff5c466",
      "code": 22,
-     "file": "tu-22-den-26.va",
-     "size": 4339658,
-     "sha256": "1b534990a094a1dcff11f43c13027c0a4306ad1a42cc6150800cdd51c7688329"
+     "file": "tu-22-den-27.va",
+     "size": 4442787,
+     "sha256": "4d2225d56c7f348cb7bed4dffdc5ae5912028fcd3bdf5ca3ba79559ace3e8289"
+    },
+    {
+     "tu": "bdc1530571ad0bc650cb0f5cc25ad2d011bea91a942b80730000ab0301ac1fc2",
+     "code": 25,
+     "file": "tu-25-den-27.va",
+     "size": 1458264,
+     "sha256": "242d9f22e6a367a44bba753afd3c75368319f54e837c38a448a3c0967047177e"
     },
     {
      "tu": "7b5da664e1f8c08d54ca33a5559525bca8e0b40cbc9c8d258f8f1cb07b389a5b",
      "code": 24,
-     "file": "tu-24-den-26-2.va",
-     "size": 4305895,
-     "sha256": "9e099aa7c2986eab41bcbdc95420e687614096f3b166ba1c96c04854f0ecbe27"
+     "file": "tu-24-den-27-2.va",
+     "size": 4430428,
+     "sha256": "13f6d7727b70067a39f56191a61a20f4e9940d19c085b8e99a53f0d61c2b90c2"
     },
     {
      "tu": "a7c15a68234b73060424e9efc344ea178244d8cd6bca3ff25480df568b447d0f",
      "code": 22,
-     "file": "tu-22-den-26-2.va",
-     "size": 4339655,
-     "sha256": "5ff43dcc3624bb3879ebfddd0a45ba27f33fc8fe57a1bbb5c5094637de5aaca9"
+     "file": "tu-22-den-27-2.va",
+     "size": 4442794,
+     "sha256": "e4186955f08df761017c29067484e29f75c2f3f18f2b067e64c051629c0e5de1"
+    },
+    {
+     "tu": "8c4986594c85492772f2dce201f41cef8bb48e5792a60c77aec4437a8bfa6177",
+     "code": 23,
+     "file": "tu-23-den-27.va",
+     "size": 4442788,
+     "sha256": "61fe030268325d96be795bb094c4c2f31bd8d3d794980a8dde37f97bf010cfbf"
+    },
+    {
+     "tu": "bc88bf94f08d994e56bb7f673538bdb1189f8ac3c27c26b0557aee9bb4e1b246",
+     "code": 26,
+     "file": "tu-26-den-27.va",
+     "size": 1458078,
+     "sha256": "732d2fe09ebaca7076049a85b85232632c425191e02c749e65e195ea3ee0af72"
     },
     {
      "tu": "160833818149779fdb06c12d79bdaa35908078bcc4a5508291953e65098612d1",
      "code": 25,
-     "file": "tu-25-den-26-2.va",
-     "size": 1333619,
-     "sha256": "034db8d66805b7bdff511a97a41ebfeab39189fe744398743c4752e44456b136"
+     "file": "tu-25-den-27-2.va",
+     "size": 1458274,
+     "sha256": "6b7e9cec37973c0f0220d04dcc2d3652b7598d883eae6fad5648ff61340ccb37"
+    },
+    {
+     "tu": "60cbaa916deb71a6eee64fb5ff14512c4bcce19e64f488faa6a0cba4515a22fd",
+     "code": 23,
+     "file": "tu-23-den-27-2.va",
+     "size": 4442783,
+     "sha256": "ba931473a0840ba3a4dc09bed39d12bd1928cc97d875fc6efda7b8efd744915d"
+    },
+    {
+     "tu": "bcfc0658dce2f754549f7d422edc5d0229bb239ffb41d5a4119fcaa4dbbcbe14",
+     "code": 26,
+     "file": "tu-26-den-27-2.va",
+     "size": 1458082,
+     "sha256": "fd3ba0a3618f51eeb85e5ebabe1830b34305fc80372b4aaf75204a69012ff53a"
     }
    ]
   }
