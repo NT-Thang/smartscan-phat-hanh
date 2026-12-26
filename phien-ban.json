@@ -2,47 +2,26 @@
  "goi": [
   {
    "pkg": "org.smartscan.offline",
-   "version": "0.9.31",
-   "code": 32,
+   "version": "0.9.32",
+   "code": 33,
    "file": "SmartScan-Offline.apk",
-   "size": 23972872,
-   "sha256": "3edb37235ea047adac08b12259820a1e3de276709ea2f25ab6603b80c5b55435",
-   "notes": "- Quét nét hơn: trong phòng, máy tự rút ngắn thời gian phơi để tay rung không làm nhòe chữ; chưa bắt được nét thì lấy nét lại đúng vào tờ giấy; chụp xong mà ảnh còn mềm thì tự chụp thêm một lần rồi giữ ảnh rõ hơn.\n- Khung nhận diện đứng yên, không nháy màu, không nhảy dòng nhắc. Ảnh xem lại hiện sớm hơn; khung ngắm nghỉ trong lúc làm sạch trang.\n- Nhận dạng chữ đọc mỗi trang hai, ba lượt rồi bỏ phiếu từng từ: bớt sai dấu hỏi, ngã, sắc, huyền. Dấu thanh trên trang sạch giữ đúng hình hơn.\n- Giọng truyền cảm đọc nhanh hơn, nghỉ gọn hơn, lên xuống rõ hơn, bớt tiếng xì gắt; tạo tệp MP3 tốn ít thời gian hơn.\n- Chụp ảnh: trong nhà sáng và rõ hơn, bỏ chấm tím, chấm đen trên tường; hoàn thiện ảnh nhanh hơn.",
+   "size": 36330736,
+   "sha256": "5c6cbe71c6a672e0384af41806ffc48954149a76dab443cd2e6a87ce2ce1fef4",
+   "notes": "- Đọc chữ tiếng Việt làm lại: thêm bộ đọc mới tập riêng cho tiếng Việt chụp bằng điện thoại, và chọn từ theo nghĩa cả câu nên bớt hẳn những từ vô nghĩa, sai dấu.\n- Giọng truyền cảm giữ một chất giọng từ đầu tới cuối: các câu ngắn, đề mục được đọc liền mạch theo đoạn thay vì từng mẩu rời; không còn nuốt mất dòng ngắn.\n- Từ nào ảnh mờ, máy chưa chắc thì vẫn được đánh dấu để xem lại.",
    "va": [
+    {
+     "tu": "3edb37235ea047adac08b12259820a1e3de276709ea2f25ab6603b80c5b55435",
+     "code": 32,
+     "file": "tu-32-den-33.va",
+     "size": 16524570,
+     "sha256": "f1e5a326a935c00bd8aa9a47cdf119174af3556bcae68ec08f0a4a344f624d93"
+    },
     {
      "tu": "399ef05c45644d982ccb7faed22c2ca0e74311f6caec4512508dfed3da436696",
      "code": 31,
-     "file": "tu-31-den-32.va",
-     "size": 4571307,
-     "sha256": "80677a87044bc66f110c8d43cca05fc5b2de6ebfb48bff0069c7674e5c7c4fbf"
-    },
-    {
-     "tu": "bc88bf94f08d994e56bb7f673538bdb1189f8ac3c27c26b0557aee9bb4e1b246",
-     "code": 26,
-     "file": "tu-26-den-32.va",
-     "size": 12268504,
-     "sha256": "62f7f487aa108ae1b5ba822b7eef193da3f9e10b72006e3726ece3823e7758b2"
-    },
-    {
-     "tu": "c637dbc11fe796499f492e386295674ff6524a256c732632c79239690d94cb12",
-     "code": 28,
-     "file": "tu-28-den-32.va",
-     "size": 12116740,
-     "sha256": "ec87cbfe6b36072b65d8d774dad1d64fc6a1ff17df07b33dde921f4a8fec199d"
-    },
-    {
-     "tu": "ae7511b5b09bedda80174c9cd9a6e9a2e0db41506c433cf9019e5762a224a9d6",
-     "code": 27,
-     "file": "tu-27-den-32.va",
-     "size": 12116743,
-     "sha256": "3f4d48796305bc0ce335f8b5a26d5557dd6e1604d90e7e14936a34782b3476c6"
-    },
-    {
-     "tu": "bbf2b73f8082382835b1f0acd58e6825b61f34031ec594cc8d6f86cfd487952e",
-     "code": 30,
-     "file": "tu-30-den-32.va",
-     "size": 11534105,
-     "sha256": "2c5de87d98e9b7c93fe433354a241531d8c231be75e27673302951d46bd17751"
+     "file": "tu-31-den-33.va",
+     "size": 16580720,
+     "sha256": "a659d7d53e176728fd7a1dcdf9b079ba0d28e778b32f908df65a8b5dc4a783a1"
     }
    ]
   }
