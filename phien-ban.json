@@ -2,33 +2,33 @@
  "goi": [
   {
    "pkg": "org.smartscan.offline",
-   "version": "0.9.33",
-   "code": 34,
+   "version": "0.9.34",
+   "code": 35,
    "file": "SmartScan-Offline.apk",
    "size": 36916683,
-   "sha256": "9ba577941a88cd36dde03da7cce845df0258117740b6276b740a0e857ecd9b17",
-   "notes": "- Xóa trắng làm lại: phóng to tới 10 lần, có kính lúp cạnh ngón tay, tự tránh chữ in khi tô sát chữ, chạm một cái là hết vết bẩn, hoàn tác được cả sau khi lưu.\n- Sửa lỗi hai ngón tay phóng to bị hiểu nhầm thành kéo khung, làm trắng cả mảng giữa trang. Mảng trắng của bản cũ mở ra gỡ lại được.\n- Sửa chữ quét sai ngay trên trang: chạm vào chữ, chọn gợi ý hoặc gõ lại, chữ mới theo đúng cỡ và kiểu chữ của trang.\n- Giọng đọc ba miền Bắc, Trung, Nam: sáu giọng nam, nữ, nghe thử rồi chọn. Tải một lần 269 MB, máy từ 4 GB RAM.",
+   "sha256": "7c7515ef6abfd4655787c8cc8859e44ac3fefe1418a3fe7b3178df5b2cbe9f07",
+   "notes": "- Đang phóng to thì dời trang bằng một ngón: bấm Kéo trang, kéo tới chỗ cần xóa, bấm Xóa tiếp. Hoặc kéo khung nhỏ trên hình thu gọn của trang ở góc, không cần bỏ công cụ đang cầm.\n- Chạm vết: khi đã phóng to, kéo là dời trang, chạm là xóa. Hai ngón trượt song song chỉ dời trang; nhấc một ngón vẫn kéo tiếp được.\n- Phóng to ở màn xem trang rồi bấm Xóa trắng thì mở đúng chỗ đang xem; lưu xong về lại đúng chỗ. Đổi công cụ, trang đứng yên không nhảy.\n- Thấy chữ sai là sửa được ngay: đang xóa hoặc đang kéo trang thì chạm vào chữ, bấm Sửa chữ; ở màn xem trang thì giữ tay vào chữ. Sửa xong về lại chỗ đang làm.",
    "va": [
     {
      "tu": "5c6cbe71c6a672e0384af41806ffc48954149a76dab443cd2e6a87ce2ce1fef4",
      "code": 33,
-     "file": "tu-33-den-34.va",
-     "size": 5202780,
-     "sha256": "c647c2ae3f86cc969acd38f018492191ff73a1165c35e838bd02e0ccfd44ac60"
+     "file": "tu-33-den-35.va",
+     "size": 5205559,
+     "sha256": "14dafba6b5b7fa9dfeae9aeca8daef8a8b603259f131eaba4c6130f5fe2c5a21"
     },
     {
      "tu": "3edb37235ea047adac08b12259820a1e3de276709ea2f25ab6603b80c5b55435",
      "code": 32,
-     "file": "tu-32-den-34.va",
-     "size": 17188653,
-     "sha256": "5ebec0dea55d13eae07d51e862967c9b243447871d0e52c76a944d69c602f908"
+     "file": "tu-32-den-35.va",
+     "size": 17191529,
+     "sha256": "ad2711958441ef8976ea84b690207df5a868ab7f51c8878c1b3d82d7fc185083"
     },
     {
-     "tu": "399ef05c45644d982ccb7faed22c2ca0e74311f6caec4512508dfed3da436696",
-     "code": 31,
-     "file": "tu-31-den-34.va",
-     "size": 17211544,
-     "sha256": "803edd77fa09dd67e28879841b1b2d72dcdce15bbca284ed6950cc7777840bcc"
+     "tu": "9ba577941a88cd36dde03da7cce845df0258117740b6276b740a0e857ecd9b17",
+     "code": 34,
+     "file": "tu-34-den-35.va",
+     "size": 84499,
+     "sha256": "444af4c01d659c4c0868a1a27de9eced5a55ff98b89970013b8c55b09da0179f"
     }
    ]
   }
