@@ -2,33 +2,33 @@
  "goi": [
   {
    "pkg": "org.smartscan.offline",
-   "version": "0.9.35",
-   "code": 36,
+   "version": "0.9.36",
+   "code": 37,
    "file": "SmartScan-Offline.apk",
-   "size": 36937163,
-   "sha256": "34f4d4fbc8dc73f4edab14f559cb9b8be200dce896a546226bc24d8302922531",
-   "notes": "- Sửa chữ bằng cách gõ thẳng: chạm vào chữ sai là bàn phím bật lên, gõ tới đâu trên trang hiện tới đó, bấm Enter là xong. Bản trước bàn phím vừa bật đã tắt nên không gõ được, nay đã sửa.\n- Bấm Cả dòng để sửa một lượt nhiều chữ, thêm hoặc bớt chữ. Chữ mới dài hơn thì các chữ sau tự dời sang phải, giữ nguyên nét in; không lấn qua đường kẻ bảng.\n- Chạm chỗ trống trong dòng để thêm chữ. Chữ đúng mà in mờ, nhòe thì có nút vẽ lại cho rõ.\n- PDF xuất ra luôn có lớp chữ để tìm và sao chép, kể cả khi vừa xóa trắng xong. Trước đây xóa trắng rồi xuất ngay thì mất lớp chữ.\n- Trang có chữ chìm không còn bị lặp vài chữ đầu dòng trong phần văn bản.\n- Gạch chân chữ nghi sai ít báo nhầm hơn hẳn; gợi ý có thêm chữ giống nét nhất, kể cả chữ ít gặp.",
+   "size": 37097450,
+   "sha256": "e4137b33e7cdb78ab9d76af3e5e6fb402b1c9f6a25994b15c39571c2054f64c6",
+   "notes": "- Đọc được Excel: .xlsx, .xls đời cũ, .csv, .ods, cả bảng mà phần mềm kế toán xuất ra rồi đặt đuôi .xls. Có ô gộp, màu, viền, hình, giữ hàng tiêu đề; chụm hai ngón để phóng; chạm ô xem đủ nội dung và công thức; kéo chọn vùng thấy ngay tổng; tìm không dấu; sao chép dán sang Zalo, Word.\n- Đọc được Word đời cũ .doc và tệp gõ bằng phông .VnTime, VNI-Times: chữ hiện đúng, không còn ký tự lạ.\n- Mở tệp có sẵn trong máy: bấm vào tệp trong Zalo, Gmail, mục Tải về rồi chọn ScaNTT Image, hoặc bấm Mở tệp để đọc ở màn chính. Chỉ đọc, không tự cất vào kho. Muốn bấm là mở ngay: vào Cài đặt, chọn Đặt làm ứng dụng mở tệp mặc định.\n- Màn Xóa trắng xếp lại: năm nút Xóa vết, Xóa chữ, Sửa chữ, Thêm chữ, Lấy lại luôn nằm một chỗ ở dưới cùng.\n- Xóa chữ: chạm vào chữ là mất, quét ngón tay qua nhiều chữ để xóa một lượt, hoặc xóa cả dòng.\n- Thêm chữ ở bất kỳ đâu trên trang: chạm rồi gõ. Cỡ, kiểu và màu tự lấy theo chữ in gần đó; kéo để dời, kéo ô tròn để đổi cỡ.",
    "va": [
-    {
-     "tu": "5c6cbe71c6a672e0384af41806ffc48954149a76dab443cd2e6a87ce2ce1fef4",
-     "code": 33,
-     "file": "tu-33-den-36.va",
-     "size": 5222982,
-     "sha256": "52d6ede299821c1965e2de98dbe29efb296763cf0ef14f3cf8c2566155362a32"
-    },
     {
      "tu": "7c7515ef6abfd4655787c8cc8859e44ac3fefe1418a3fe7b3178df5b2cbe9f07",
      "code": 35,
-     "file": "tu-35-den-36.va",
-     "size": 1455631,
-     "sha256": "a2c2be52580d3cf11283cb83eeadf735f3f91a0144976e774715d11a5bd59c03"
+     "file": "tu-35-den-37.va",
+     "size": 1659345,
+     "sha256": "c0789aafc734682baf1845f044514c143c1d8bb543fe6cf1027987c32edbe007"
+    },
+    {
+     "tu": "34f4d4fbc8dc73f4edab14f559cb9b8be200dce896a546226bc24d8302922531",
+     "code": 36,
+     "file": "tu-36-den-37.va",
+     "size": 1659344,
+     "sha256": "52bd71d1a3f51fb6fb87ef1983ee2df7999ab982d037230570fb5818facb0faf"
     },
     {
      "tu": "9ba577941a88cd36dde03da7cce845df0258117740b6276b740a0e857ecd9b17",
      "code": 34,
-     "file": "tu-34-den-36.va",
-     "size": 1475038,
-     "sha256": "2d3b3eb28c254ed71e11270a8564e19c3f949d810fab7d8bd9bbe1d70bb6b308"
+     "file": "tu-34-den-37.va",
+     "size": 1659343,
+     "sha256": "a5a131c51869a9b57bb8ccb8d8560b85c804aa2ee4bd702568b8a003334c33ac"
     }
    ]
   }
