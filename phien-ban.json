@@ -2,26 +2,33 @@
  "goi": [
   {
    "pkg": "org.smartscan.offline",
-   "version": "0.9.32",
-   "code": 33,
+   "version": "0.9.33",
+   "code": 34,
    "file": "SmartScan-Offline.apk",
-   "size": 36330736,
-   "sha256": "5c6cbe71c6a672e0384af41806ffc48954149a76dab443cd2e6a87ce2ce1fef4",
-   "notes": "- Đọc chữ tiếng Việt làm lại: thêm bộ đọc mới tập riêng cho tiếng Việt chụp bằng điện thoại, và chọn từ theo nghĩa cả câu nên bớt hẳn những từ vô nghĩa, sai dấu.\n- Giọng truyền cảm giữ một chất giọng từ đầu tới cuối: các câu ngắn, đề mục được đọc liền mạch theo đoạn thay vì từng mẩu rời; không còn nuốt mất dòng ngắn.\n- Từ nào ảnh mờ, máy chưa chắc thì vẫn được đánh dấu để xem lại.",
+   "size": 36916683,
+   "sha256": "9ba577941a88cd36dde03da7cce845df0258117740b6276b740a0e857ecd9b17",
+   "notes": "- Xóa trắng làm lại: phóng to tới 10 lần, có kính lúp cạnh ngón tay, tự tránh chữ in khi tô sát chữ, chạm một cái là hết vết bẩn, hoàn tác được cả sau khi lưu.\n- Sửa lỗi hai ngón tay phóng to bị hiểu nhầm thành kéo khung, làm trắng cả mảng giữa trang. Mảng trắng của bản cũ mở ra gỡ lại được.\n- Sửa chữ quét sai ngay trên trang: chạm vào chữ, chọn gợi ý hoặc gõ lại, chữ mới theo đúng cỡ và kiểu chữ của trang.\n- Giọng đọc ba miền Bắc, Trung, Nam: sáu giọng nam, nữ, nghe thử rồi chọn. Tải một lần 269 MB, máy từ 4 GB RAM.",
    "va": [
+    {
+     "tu": "5c6cbe71c6a672e0384af41806ffc48954149a76dab443cd2e6a87ce2ce1fef4",
+     "code": 33,
+     "file": "tu-33-den-34.va",
+     "size": 5202780,
+     "sha256": "c647c2ae3f86cc969acd38f018492191ff73a1165c35e838bd02e0ccfd44ac60"
+    },
     {
      "tu": "3edb37235ea047adac08b12259820a1e3de276709ea2f25ab6603b80c5b55435",
      "code": 32,
-     "file": "tu-32-den-33.va",
-     "size": 16524570,
-     "sha256": "f1e5a326a935c00bd8aa9a47cdf119174af3556bcae68ec08f0a4a344f624d93"
+     "file": "tu-32-den-34.va",
+     "size": 17188653,
+     "sha256": "5ebec0dea55d13eae07d51e862967c9b243447871d0e52c76a944d69c602f908"
     },
     {
      "tu": "399ef05c45644d982ccb7faed22c2ca0e74311f6caec4512508dfed3da436696",
      "code": 31,
-     "file": "tu-31-den-33.va",
-     "size": 16580720,
-     "sha256": "a659d7d53e176728fd7a1dcdf9b079ba0d28e778b32f908df65a8b5dc4a783a1"
+     "file": "tu-31-den-34.va",
+     "size": 17211544,
+     "sha256": "803edd77fa09dd67e28879841b1b2d72dcdce15bbca284ed6950cc7777840bcc"
     }
    ]
   }
