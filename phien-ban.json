@@ -2,33 +2,33 @@
  "goi": [
   {
    "pkg": "org.smartscan.offline",
-   "version": "0.9.34",
-   "code": 35,
+   "version": "0.9.35",
+   "code": 36,
    "file": "SmartScan-Offline.apk",
-   "size": 36916683,
-   "sha256": "7c7515ef6abfd4655787c8cc8859e44ac3fefe1418a3fe7b3178df5b2cbe9f07",
-   "notes": "- Đang phóng to thì dời trang bằng một ngón: bấm Kéo trang, kéo tới chỗ cần xóa, bấm Xóa tiếp. Hoặc kéo khung nhỏ trên hình thu gọn của trang ở góc, không cần bỏ công cụ đang cầm.\n- Chạm vết: khi đã phóng to, kéo là dời trang, chạm là xóa. Hai ngón trượt song song chỉ dời trang; nhấc một ngón vẫn kéo tiếp được.\n- Phóng to ở màn xem trang rồi bấm Xóa trắng thì mở đúng chỗ đang xem; lưu xong về lại đúng chỗ. Đổi công cụ, trang đứng yên không nhảy.\n- Thấy chữ sai là sửa được ngay: đang xóa hoặc đang kéo trang thì chạm vào chữ, bấm Sửa chữ; ở màn xem trang thì giữ tay vào chữ. Sửa xong về lại chỗ đang làm.",
+   "size": 36937163,
+   "sha256": "34f4d4fbc8dc73f4edab14f559cb9b8be200dce896a546226bc24d8302922531",
+   "notes": "- Sửa chữ bằng cách gõ thẳng: chạm vào chữ sai là bàn phím bật lên, gõ tới đâu trên trang hiện tới đó, bấm Enter là xong. Bản trước bàn phím vừa bật đã tắt nên không gõ được, nay đã sửa.\n- Bấm Cả dòng để sửa một lượt nhiều chữ, thêm hoặc bớt chữ. Chữ mới dài hơn thì các chữ sau tự dời sang phải, giữ nguyên nét in; không lấn qua đường kẻ bảng.\n- Chạm chỗ trống trong dòng để thêm chữ. Chữ đúng mà in mờ, nhòe thì có nút vẽ lại cho rõ.\n- PDF xuất ra luôn có lớp chữ để tìm và sao chép, kể cả khi vừa xóa trắng xong. Trước đây xóa trắng rồi xuất ngay thì mất lớp chữ.\n- Trang có chữ chìm không còn bị lặp vài chữ đầu dòng trong phần văn bản.\n- Gạch chân chữ nghi sai ít báo nhầm hơn hẳn; gợi ý có thêm chữ giống nét nhất, kể cả chữ ít gặp.",
    "va": [
     {
      "tu": "5c6cbe71c6a672e0384af41806ffc48954149a76dab443cd2e6a87ce2ce1fef4",
      "code": 33,
-     "file": "tu-33-den-35.va",
-     "size": 5205559,
-     "sha256": "14dafba6b5b7fa9dfeae9aeca8daef8a8b603259f131eaba4c6130f5fe2c5a21"
+     "file": "tu-33-den-36.va",
+     "size": 5222982,
+     "sha256": "52d6ede299821c1965e2de98dbe29efb296763cf0ef14f3cf8c2566155362a32"
     },
     {
-     "tu": "3edb37235ea047adac08b12259820a1e3de276709ea2f25ab6603b80c5b55435",
-     "code": 32,
-     "file": "tu-32-den-35.va",
-     "size": 17191529,
-     "sha256": "ad2711958441ef8976ea84b690207df5a868ab7f51c8878c1b3d82d7fc185083"
+     "tu": "7c7515ef6abfd4655787c8cc8859e44ac3fefe1418a3fe7b3178df5b2cbe9f07",
+     "code": 35,
+     "file": "tu-35-den-36.va",
+     "size": 1455631,
+     "sha256": "a2c2be52580d3cf11283cb83eeadf735f3f91a0144976e774715d11a5bd59c03"
     },
     {
      "tu": "9ba577941a88cd36dde03da7cce845df0258117740b6276b740a0e857ecd9b17",
      "code": 34,
-     "file": "tu-34-den-35.va",
-     "size": 84499,
-     "sha256": "444af4c01d659c4c0868a1a27de9eced5a55ff98b89970013b8c55b09da0179f"
+     "file": "tu-34-den-36.va",
+     "size": 1475038,
+     "sha256": "2d3b3eb28c254ed71e11270a8564e19c3f949d810fab7d8bd9bbe1d70bb6b308"
     }
    ]
   }
