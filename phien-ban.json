@@ -2,33 +2,33 @@
  "goi": [
   {
    "pkg": "org.smartscan.offline",
-   "version": "0.9.38",
-   "code": 39,
+   "version": "0.9.39",
+   "code": 40,
    "file": "SmartScan-Offline.apk",
-   "size": 34664945,
-   "sha256": "f9079200e018f19da875bcade8041ffae99f77b6d6ea1a772ef4d9b008e3034b",
-   "notes": "- Nhẹ máy hơn: gói giọng đọc đã tải tự thu từ 269 MB còn 69 MB ngay trên máy, không phải tải lại, nghe như cũ.\n- Bớt giọng: bỏ hai giọng miền Trung nghe không giống thật và gói giọng truyền cảm. Còn bốn giọng nam, nữ miền Bắc và miền Nam.\n- Cài đặt có mục Dung lượng: thấy phần nào nặng, tài liệu nào nặng, dọn tệp tạm, thùng rác, gói tải thêm.\n- Một nút thu gọn ảnh gốc của các trang đã quét, bớt khoảng một nửa, giữ nguyên số điểm ảnh; trang đã làm đẹp và chữ không đổi. Trang quét từ nay tự cất ở dạng gọn khi máy rảnh.\n- Tệp cài nhẹ hơn, phần mềm chiếm ít chỗ hơn trên máy.\n- Rời sang ứng dụng khác thì trả bớt bộ nhớ cho máy.\n- Sửa lỗi: một số ít mã khôi phục (khoảng 1 trên 70 mã) gõ đúng mà vẫn bị báo thiếu ký tự.",
+   "size": 30499313,
+   "sha256": "fca76e7d88c3ce3591dab32aa0241ebd2e2e23ce62be5b2a6278698665b8274c",
+   "notes": "- Gói giọng đọc tải về chỉ còn 61 MB, trước là 269 MB. Máy đã có gói thì giữ nguyên, không phải tải lại.\n- Nhẹ máy thêm: phần mềm chiếm ít hơn khoảng 16 MB, tệp cài còn khoảng 30 MB.\n- Ổn định hơn: nếu bộ đọc chữ mới không chạy được trên một đời máy nào đó, ứng dụng tự chuyển sang bộ đọc cũ thay vì tắt giữa chừng.",
    "va": [
+    {
+     "tu": "f9079200e018f19da875bcade8041ffae99f77b6d6ea1a772ef4d9b008e3034b",
+     "code": 39,
+     "file": "tu-39-den-40.va",
+     "size": 4411455,
+     "sha256": "984f290da96ed83f08ea8148ae44d598a64c6fde98b051a60088ec74c9ac1b94"
+    },
     {
      "tu": "e4137b33e7cdb78ab9d76af3e5e6fb402b1c9f6a25994b15c39571c2054f64c6",
      "code": 37,
-     "file": "tu-37-den-39.va",
-     "size": 7440149,
-     "sha256": "0f756138e5975058fa3165bbd50c9e3ccd492e69d51dd7fcfe37e0e4e836afbd"
-    },
-    {
-     "tu": "34f4d4fbc8dc73f4edab14f559cb9b8be200dce896a546226bc24d8302922531",
-     "code": 36,
-     "file": "tu-36-den-39.va",
-     "size": 7518864,
-     "sha256": "321bf5b97f1524db58ede4ba7b679e79050cdfc9dabcb3d375437f2edba7a486"
+     "file": "tu-37-den-40.va",
+     "size": 10243151,
+     "sha256": "d83bbc567d3c43d00d7f323d3f6921469018301c971f17b75dbdab6edec37ffb"
     },
     {
      "tu": "28c85b8c8ceab8a41e7f1147895dbf7df5cd6160113d3794a749983265a990db",
      "code": 38,
-     "file": "tu-38-den-39.va",
-     "size": 7186329,
-     "sha256": "b977e9d4b66371f337b6f8784a4ef343471e171a8b5b5b60cdc50fb45e74f2f3"
+     "file": "tu-38-den-40.va",
+     "size": 9989761,
+     "sha256": "84a7c8979730f0c87d4f92ef0dae57b7f948afc1f4d13ceede33a17c6ebdb6de"
     }
    ]
   }
