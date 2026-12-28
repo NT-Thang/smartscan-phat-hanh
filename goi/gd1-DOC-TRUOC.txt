@@ -1,0 +1,10 @@
+Gói giọng đọc tiếng Việt cho ứng dụng ScaNTT Image
+
+Các tệp gd1-*.onnx.gz là bản đã sửa của mô hình VieNeu-TTS v3 Nano.
+Tác giả mô hình: Phạm Nguyễn Ngọc Bảo. Giấy phép: Apache License 2.0 (gd1-LICENSE), ghi chú của tác giả ở gd1-NOTICE.
+Bản gốc: https://huggingface.co/pnnbao-ump/VieNeu-TTS-v3-Nano, phiên bản 58743fbdfbc6675cfdbe7b6f6d75489660cb16d9.
+
+Thay đổi so với bản gốc (NT Thắng, 28/12/2026): hệ số của các phép MatMul, Gemm, Conv đổi từ số thực 32 bit sang số nguyên 8 bit, mỗi cột một tỉ lệ, thêm phép DequantizeLinear để giãn lại khi mở; nén gzip. Không tập lại, không thêm giọng.
+Không dùng để giả giọng người khác hay lừa đảo; khi gửi âm thanh cho người khác thì nói rõ đây là giọng do máy tạo.
+
+These files are modified versions of VieNeu-TTS v3 Nano (Apache License 2.0): weights of MatMul, Gemm and Conv nodes were quantized from float32 to per-channel int8 and the files were gzip-compressed.
